@@ -1,0 +1,61 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #ffffff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.main-img {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.question h1 {
+  font-size: 1.6rem;
+  margin-bottom: 30px;
+}
+
+.button-area {
+  position: relative;
+  height: 120px;
+}
+
+button {
+  font-size: 1.1rem;
+  padding: 14px 26px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  position: absolute;
+  transition: transform 0.2s ease;
+}
+
+#yesBtn {
+  background: #ff4d6d;
+  color: white;
+  left: 50%;
+  transform: translateX(-50%) scale(1);
+}
+
+#noBtn {
+  background: #ccc;
+  left: 50%;
+  top: 60px;
+  transform: translateX(-50%) scale(1);
+}
